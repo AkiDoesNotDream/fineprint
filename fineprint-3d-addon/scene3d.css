@@ -1,0 +1,14 @@
+.fp-three{width:100%;height:24rem;cursor:grab;touch-action:pan-y}
+.fp-three:active{cursor:grabbing}
+.fp-three canvas{display:block}
+@media(min-width:1000px){
+  .fp-hero .fp-scene{position:absolute;right:1rem;top:50%;width:24rem;margin-top:-12rem}
+  .fpx>header{position:relative;padding-right:21rem!important;min-height:20rem}
+  .fpx>header .fp-scene{position:absolute;right:1rem;top:0;width:20rem}
+}
+.fp-scene{text-align:center;position:relative}
+.fp-scene p{margin:0;font-size:.95rem}
+.fp-scene .fp-scene-key{position:absolute;opacity:0;pointer-events:none}
+.fp-scene .fp-scene-key:focus-visible{opacity:1;position:static;pointer-events:auto;margin:.25rem}
+.fp-flash{outline:4px solid #121413;outline-offset:4px}
+@media(min-width:1000px){.fpx>header{min-height:22rem}.fpx>header .fp-three{height:17rem}}

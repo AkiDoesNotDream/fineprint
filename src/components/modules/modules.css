@@ -1,0 +1,277 @@
+/* Cohesive module styling matching New_UI.zip's exact visual identity:
+   #E9EDEC bg, #F6F8F7 card, #FFFFFF surface, #121413 ink, #4E5451 soft,
+   #DFF24F lime, #B5A8FB lilac, #72E494 mint, #F6B48A peach, Outfit typography. */
+
+.fpm-switcher-wrap {
+  background: #E9EDEC;
+  border-bottom: 1px solid #D5DAD8;
+  padding: 0.65rem 1.25rem;
+}
+
+.fpm-switcher {
+  max-width: 1280px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  font-family: Outfit, Arial, sans-serif;
+  color: #121413;
+}
+
+.fpm-switcher-label {
+  font-size: 0.85rem;
+  font-weight: 500;
+  color: #4E5451;
+}
+
+.fpm-switcher-pills {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.fpm-switcher-pill {
+  border: 0;
+  border-radius: 99px;
+  padding: 0.45rem 1rem;
+  font: inherit;
+  font-size: 0.9rem;
+  font-weight: 500;
+  background: #FFFFFF;
+  color: #121413;
+  cursor: pointer;
+  transition: opacity 0.2s;
+}
+
+.fpm-switcher-pill:hover {
+  opacity: 0.8;
+}
+
+.fpm-switcher-pill.is-active {
+  background: #121413;
+  color: #DFF24F;
+}
+
+.fpm-form-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 0.9rem;
+  margin: 1rem 0;
+}
+
+.fpm-field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  font-size: 0.92rem;
+}
+
+.fpm-field span {
+  color: #4E5451;
+  font-weight: 500;
+}
+
+.fpm-field input[type="number"],
+.fpm-field input[type="text"],
+.fpm-field input[type="date"],
+.fpm-field select {
+  font: inherit;
+  padding: 0.6rem 0.85rem;
+  border-radius: 14px;
+  border: 1px solid #D5DAD8;
+  background: #FFFFFF;
+  color: #121413;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.fpm-toggle {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-size: 0.95rem;
+  cursor: pointer;
+  margin: 0.5rem 0;
+}
+
+.fpm-toggle input {
+  accent-color: #121413;
+  width: 1.05rem;
+  height: 1.05rem;
+}
+
+.fpm-subcard {
+  background: #FFFFFF;
+  border: 1px solid #D5DAD8;
+  border-radius: 20px;
+  padding: 1.25rem;
+  margin-top: 1rem;
+}
+
+.fpm-banner {
+  background: #DFF24F;
+  color: #121413;
+  border-radius: 18px;
+  padding: 0.9rem 1.2rem;
+  font-size: 0.95rem;
+  margin-bottom: 1rem;
+}
+
+.fpm-banner-lilac {
+  background: #B5A8FB;
+}
+
+.fpm-banner-mint {
+  background: #72E494;
+}
+
+.fpm-banner-peach {
+  background: #F6B48A;
+}
+
+.fpm-table-wrap {
+  width: 100%;
+  overflow-x: auto;
+  margin-top: 1rem;
+}
+
+.fpm-table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #FFFFFF;
+  border-radius: 16px;
+  overflow: hidden;
+  font-size: 0.95rem;
+}
+
+.fpm-table th,
+.fpm-table td {
+  padding: 0.85rem 0.95rem;
+  text-align: left;
+  vertical-align: top;
+  border-bottom: 1px solid #E9EDEC;
+}
+
+.fpm-table th {
+  font-weight: 500;
+  color: #4E5451;
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  background: #F6F8F7;
+}
+
+.fpm-table tr.is-changed td:first-child {
+  font-weight: 600;
+}
+
+.fpm-badge {
+  display: inline-block;
+  border-radius: 99px;
+  padding: 0.2rem 0.7rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  background: #E9EDEC;
+  color: #121413;
+}
+
+.fpm-badge-lime {
+  background: #DFF24F;
+}
+
+.fpm-badge-ink {
+  background: #121413;
+  color: #FFFFFF;
+}
+
+.fpm-big-metric {
+  font-size: clamp(2rem, 4vw, 3rem);
+  font-weight: 400;
+  line-height: 1.1;
+  display: block;
+  margin: 0.25rem 0;
+}
+
+.fpm-compare-box {
+  margin-top: 1rem;
+  padding: 1rem;
+  border-radius: 18px;
+  background: #FFFFFF;
+  border: 1px solid #D5DAD8;
+}
+
+/* Companion demo/paste/sample-compare strip sitting outside Claude's verbatim files */
+.fpm-view {
+  min-height: 100vh;
+  background: #E9EDEC;
+}
+
+.fpm-view .fpx {
+  min-height: 0;
+  padding-bottom: 1.5rem;
+}
+
+.fpm-companion {
+  background: #E9EDEC;
+  color: #121413;
+  font: 1rem/1.55 Outfit, Arial, sans-serif;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 1.25rem 3rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.75rem;
+}
+
+.fpm-companion-btn {
+  border: 0;
+  border-radius: 99px;
+  padding: 0.7rem 1.4rem;
+  font: inherit;
+  font-weight: 500;
+  background: #DFF24F;
+  color: #121413;
+  cursor: pointer;
+}
+
+.fpm-companion-plain {
+  background: #FFFFFF;
+}
+
+.fpm-companion-details {
+  width: 100%;
+  max-width: 720px;
+  background: #F6F8F7;
+  border-radius: 20px;
+  padding: 1rem 1.25rem;
+}
+
+.fpm-companion-details summary {
+  cursor: pointer;
+  font-weight: 500;
+  text-decoration: underline;
+}
+
+.fpm-companion-details textarea {
+  display: block;
+  width: 100%;
+  margin: 0.75rem 0;
+  padding: 0.9rem 1rem;
+  border-radius: 16px;
+  border: 1px solid #D5DAD8;
+  background: #FFFFFF;
+  color: #121413;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+@media print {
+  .fpm-switcher-wrap,
+  .fpm-companion,
+  .fpm-no-print {
+    display: none !important;
+  }
+}

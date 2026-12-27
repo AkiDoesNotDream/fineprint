@@ -1,0 +1,32 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022"],
+    "module": "NodeNext",
+    "moduleResolution": "NodeNext",
+    "rootDir": ".",
+    "outDir": "dist-server",
+    "skipLibCheck": true,
+    "strict": true,
+    "esModuleInterop": true,
+    "isolatedModules": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "noFallthroughCasesInSwitch": true,
+    "sourceMap": false
+  },
+  "include": [
+    "server/**/*.ts",
+    "src/types/**/*.ts",
+    "src/lib/schemas.ts",
+    "src/lib/chatSchemas.ts",
+    "src/lib/employmentSchemas.ts",
+    "src/lib/rentalSchemas.ts",
+    "src/lib/costCalculator.ts",
+    "src/lib/employmentCalculator.ts",
+    "src/lib/rentalCalculator.ts",
+    "src/lib/evidenceValidator.ts",
+    "src/lib/cancellationEngine.ts",
+    "src/lib/formatters.ts"
+  ]
+}

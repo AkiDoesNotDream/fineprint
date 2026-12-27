@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+:root {
+  color: #121413;
+  background-color: #E9EDEC;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #E9EDEC;
+  color: #121413;
+  -webkit-font-smoothing: antialiased;
+}
+
+@media print {
+  .fp-nav,
+  .fp-actions,
+  .fp-btn,
+  .fp-link,
+  .fp-dock,
+  .fpx-switch,
+  .fps-backdrop,
+  .fps-sim-presets,
+  .fps-sim-controls {
+    display: none !important;
+  }
+
+  .fp {
+    background: #FFFFFF !important;
+  }
+
+  .fp main {
+    max-width: 100% !important;
+    padding: 0 !important;
+  }
+
+  .fp-tile,
+  .fp-report section:not(.fp-head) {
+    break-inside: avoid;
+  }
+}
